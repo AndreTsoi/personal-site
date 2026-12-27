@@ -10,24 +10,19 @@
     "image": "https://images4.penguinrandomhouse.com/cover/9780425280867"
   },
   {
-    "title": "The Perks of Being a Wallflower",
-    "source": "https://www.williamdam.dk/the-perks-of-being-a-wallflower__78228",
-    "image": "https://www.williamdam.dk/products/2028214/the-perks-of-being-a-wallflower.jpg"
-  },
-  {
     "title": "Slam Dunk",
     "source": "https://www.shueisha.co.jp/books/items/contents.html?isbn=4-08-871611-6",
     "image": "https://dosbg3xlm0x1t.cloudfront.net/images/items/9784088716114/1200/9784088716114_150.jpg"
   },
   {
     "title": "Legally Blonde",
-    "source": "https://filmartgallery.com/products/legally-blonde",
-    "image": "https://cdn.shopify.com/s/files/1/1057/4964/products/Legally-Blonde-Vintage-Movie-Poster-Original-1-Sheet-27x41.jpg?v=1636168562"
+    "source": "https://www.themoviedb.org/movie/8835-legally-blonde",
+    "image": "https://image.tmdb.org/t/p/original/9ohlMrJHQqKhfUKh7Zr3JQqHNLZ.jpg"
   },
   {
     "title": "Mean Girls",
-    "source": "https://filmartgallery.com/products/mean-girls",
-    "image": "https://filmartgallery.com/cdn/shop/products/Mean-Girls-Vintage-Movie-Poster-Original.jpg?v=1738910233"
+    "source": "https://www.themoviedb.org/movie/10625-mean-girls",
+    "image": "https://image.tmdb.org/t/p/original/2ZkuQXvVhh45uSvkBej4S7Ix1NJ.jpg"
   },
   {
     "title": "My Neighbor Totoro",
@@ -43,5 +38,25 @@
     "title": "Attack on Titan",
     "source": "https://watch.plex.tv/show/attack-on-titan/season/1",
     "image": "https://images.plex.tv/photo?scale=2&size=large-480&url=https%3A%2F%2Fimage.tmdb.org%2Ft%2Fp%2Foriginal%2FAgaD7s1vgIf4Soi3flAKN6Bte6u.jpg"
+  },
+  {
+    "title": "The Hunger Games",
+    "source": "https://www.goodreads.com/book/show/2767052-the-hunger-games",
+    "image": "https://m.media-amazon.com/images/S/compressed.photo.goodreads.com/books/1586722975i/2767052.jpg"
+  },
+  {
+    "title": "The Edge of Seventeen",
+    "source": "Provided by site owner",
+    "image": ""
+  },
+  {
+    "title": "Sunrise on the Reaping",
+    "source": "https://letterboxd.com/film/the-hunger-games-sunrise-on-the-reaping/",
+    "image": "https://a.ltrbxd.com/resized/film-poster/1/1/8/2/6/9/2/1182692-the-hunger-games-sunrise-on-the-reaping-0-1000-0-1500-crop.jpg?v=91001efc76"
+  },
+  {
+    "title": "Gifted",
+    "source": "https://letterboxd.com/film/gifted-2017/",
+    "image": "https://a.ltrbxd.com/resized/sm/upload/qr/og/nn/p2/2l1rACWEktbcxKGMPqvP5d905qC-0-1000-0-1500-crop.jpg?v=34855f96a1"
   }
 ]

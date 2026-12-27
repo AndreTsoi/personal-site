@@ -17,14 +17,17 @@ function Reveal({ children, delay = 0 }: { children: React.ReactNode; delay?: nu
 
 const books = [
   { src: "/covers/harry-potter.jpg", title: "Harry Potter" },
+  { src: "/covers/hunger-games-v2.jpg", title: "The Hunger Games" },
   { src: "/covers/look-closer.jpg", title: "Look Closer" },
-  { src: "/covers/perks.jpg", title: "The Perks of Being a Wallflower" },
   { src: "/covers/slam-dunk.jpg", title: "Slam Dunk" },
 ];
 
 const films = [
-  { src: "/covers/legally-blonde.jpg", title: "Legally Blonde" },
-  { src: "/covers/mean-girls.jpg", title: "Mean Girls" },
+  { src: "/covers/edge-of-seventeen-v2.jpg", title: "The Edge of Seventeen" },
+  { src: "/covers/mean-girls-v2.jpg", title: "Mean Girls" },
+  { src: "/covers/legally-blonde-v2.jpg", title: "Legally Blonde" },
+  { src: "/covers/sunrise-on-the-reaping-v2.jpg", title: "Sunrise on the Reaping" },
+  { src: "/covers/gifted-v2.jpg", title: "Gifted" },
   { src: "/covers/totoro.jpg", title: "My Neighbor Totoro" },
   { src: "/covers/spider-man.jpg", title: "Spider-Man 2" },
   { src: "/covers/attack-on-titan.jpg", title: "Attack on Titan" },
@@ -60,7 +63,7 @@ export default function Favorites() {
 
       <div className="mt-14">
         <Reveal>
-          <p className="text-[13px] uppercase tracking-[0.15em] mb-5" style={{ color: "var(--muted)" }}>Books & manga</p>
+          <p className="text-[13px] uppercase tracking-[0.15em] mb-5" style={{ color: "var(--muted)" }}>Books</p>
         </Reveal>
         <CoverGrid items={books} cols={4} />
       </div>
@@ -69,7 +72,7 @@ export default function Favorites() {
         <Reveal>
           <p className="text-[13px] uppercase tracking-[0.15em] mb-5" style={{ color: "var(--muted)" }}>Films & series</p>
         </Reveal>
-        <CoverGrid items={films} cols={5} />
+        <CoverGrid items={films} cols={4} />
       </div>
 
       <style>{`@media (max-width: 600px) { #favorites .grid { grid-template-columns: repeat(2, minmax(0,1fr)) !important; } }`}</style>
